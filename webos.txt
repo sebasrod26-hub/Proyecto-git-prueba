@@ -1,3 +1,7 @@
 webos
+HEAD
 cambio hecho en main para conflicto
 2do choque desde main
+cambio para conflicto
+segundo choque desde feature conflicto
+ feature-conflicto
