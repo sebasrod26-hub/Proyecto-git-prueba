@@ -1,4 +1,3 @@
 webos
 cambio hecho en main para conflicto
-cambio para conflicto
-feature-conflicto
+2do choque desde main
